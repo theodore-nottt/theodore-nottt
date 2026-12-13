@@ -6,7 +6,7 @@ placeholder
     </td>
     <td width="70%">
       <p align="center">
-      <h3>text</h3>
+      text
       </p>
       text
     </td>
