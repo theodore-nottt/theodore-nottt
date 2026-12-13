@@ -1,6 +1,6 @@
 <table>
   <tr>
-    <td width="30%">
+    <td width="100" height="299">
       <img src="https://wallpapercave.com/wp/wp2552423.jpg" /> 
     </td>
     <td width="70%">
