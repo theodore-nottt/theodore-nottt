@@ -25,7 +25,7 @@
   <tr>
     <td width="70%">
       <p align="center">
-      wip
+      <a href="https://prettyangel.atabook.org">ata</a>
      </p>
     </td>
     <td width="30%">
