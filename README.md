@@ -6,6 +6,9 @@ placeholder
     </td>
     <td width="70%">
       <p align="center">
+      <img width="601" height="16" alt="883x70" src="https://github.com/user-attachments/assets/ba548696-a0c0-4b92-9789-1c9639e9cf85" />
+     </p>
+       <p align="center">
       16 𝒚𝒓 𝒐𝒍𝒅
      </p>
        <p align="center">
