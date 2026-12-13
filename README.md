@@ -7,9 +7,10 @@ placeholder
     <td width="70%">
       <p align="center">
       16 𝒚𝒓 𝒐𝒍𝒅
-        testing
-      </p>
-     
+     </p>
+       <p align="center">
+      𝓼𝓱𝓮/𝓱𝓮𝓻
+     </p>
     </td>
   </tr>
 
