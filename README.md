@@ -24,8 +24,9 @@
 
   <tr>
     <td width="70%">
-      <h3>testing</h3>
-      testing
+      <p align="center">
+      wip
+     </p>
     </td>
     <td width="30%">
       <img src="https://wallpapercave.com/wp/wp2552423.jpg" width="200" height="250">
