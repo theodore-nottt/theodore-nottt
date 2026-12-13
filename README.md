@@ -14,6 +14,9 @@ placeholder
          <p align="center">
       𝓵𝓪𝓷𝓪 𝓮𝓷𝓽𝓱𝓾𝓼𝓲𝓪𝓷𝓽🕊️
      </p>
+      <p align="center">
+     </p><img width="601" height="16" alt="883x70" src="https://github.com/user-attachments/assets/ba548696-a0c0-4b92-9789-1c9639e9cf85" />
+    </td>
     </td>
   </tr>
 
