@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td width="30%">
-      <img src="<img width="1920" height="1280" alt="image" src="https://github.com/user-attachments/assets/94e28eae-b98f-4cf9-845d-bd758baf8725" /> 
+      <img src="https://wallpapercave.com/wp/wp2552423.jpg" /> 
     </td>
     <td width="70%">
       <h3>text</h3>
