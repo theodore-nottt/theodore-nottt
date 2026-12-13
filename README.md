@@ -2,7 +2,7 @@
   <tr>
     <td width="20%">
       <img width="1000" height="1000" alt="theodore" src="https://github.com/user-attachments/assets/861641d6-1ddc-40e8-af5d-cf8f9a795144" />
-/ 
+placeholder
     </td>
     <td width="70%">
       <h3>text</h3>
