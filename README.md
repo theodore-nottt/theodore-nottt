@@ -15,7 +15,7 @@
       testing
     </td>
     <td width="30%">
-      <img src="IMAGE_2_URL" width="200" height="250">
+      <img src="https://wallpapercave.com/wp/wp2552423.jpg" width="200" height="250">
     </td>
   </tr>
 
