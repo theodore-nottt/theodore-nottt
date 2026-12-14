@@ -34,7 +34,7 @@
       </p>
     </td>
     <td width="30%">
-      <img src="https://wallpapercave.com/wp/wp2552423.jpg" width="200" height="250" />
+      <img width="1183" height="1341" alt="ulikeurgirlsinsane" src="https://github.com/user-attachments/assets/3d9fd71f-ea74-4aea-9cbb-18f8afb2d1d9" />
     </td>
   </tr>
 </table>
