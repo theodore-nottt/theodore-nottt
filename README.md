@@ -4,7 +4,7 @@
 <table>
   <tr>
     <td width="20%">
-      <img width="1000" height="1000" alt="theodore" src="https://github.com/user-attachments/assets/861641d6-1ddc-40e8-af5d-cf8f9a795144" />
+      <img width="1134" height="1120" alt="image" src="https://github.com/user-attachments/assets/76fbec53-8de9-4eb1-9247-e5c7983f365b" />
     </td>
     <td width="70%">
       <p align="center">
